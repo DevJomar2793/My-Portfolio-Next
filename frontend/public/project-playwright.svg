@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="title desc">
+  <title id="title">Playwright automation framework</title>
+  <desc id="desc">A dark interface preview with test cards and automation controls</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#17122b"/>
+      <stop offset="1" stop-color="#090714"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b2168"/>
+      <stop offset="1" stop-color="#24173f"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#background)"/>
+  <circle cx="675" cy="85" r="170" fill="#7c3aed" opacity=".12"/>
+  <rect x="62" y="58" width="676" height="404" rx="24" fill="#100d1d" stroke="#594179" stroke-width="2"/>
+  <rect x="62" y="58" width="676" height="62" rx="24" fill="#20172f"/>
+  <rect x="62" y="96" width="676" height="24" fill="#20172f"/>
+  <circle cx="96" cy="89" r="7" fill="#ff6b81"/>
+  <circle cx="121" cy="89" r="7" fill="#ffc75f"/>
+  <circle cx="146" cy="89" r="7" fill="#45d19a"/>
+  <text x="186" y="95" fill="#ddd6f1" font-family="Arial, sans-serif" font-size="18" font-weight="700">Playwright Test Runner</text>
+  <rect x="94" y="150" width="186" height="280" rx="16" fill="url(#panel)" stroke="#7050a4"/>
+  <text x="116" y="184" fill="#cbbdff" font-family="Arial, sans-serif" font-size="14" font-weight="700">TEST SUITE</text>
+  <rect x="116" y="210" width="142" height="42" rx="8" fill="#4a2876"/>
+  <circle cx="132" cy="231" r="5" fill="#45d19a"/>
+  <text x="145" y="236" fill="#f4efff" font-family="Arial, sans-serif" font-size="13">Login flow</text>
+  <circle cx="132" cy="276" r="5" fill="#45d19a"/>
+  <text x="145" y="281" fill="#f4efff" font-family="Arial, sans-serif" font-size="13">Cart flow</text>
+  <circle cx="132" cy="321" r="5" fill="#ffc75f"/>
+  <text x="145" y="326" fill="#f4efff" font-family="Arial, sans-serif" font-size="13">Checkout</text>
+  <circle cx="132" cy="366" r="5" fill="#45d19a"/>
+  <text x="145" y="371" fill="#f4efff" font-family="Arial, sans-serif" font-size="13">API check</text>
+  <rect x="308" y="150" width="398" height="280" rx="16" fill="#131022" stroke="#4c3b65"/>
+  <rect x="330" y="176" width="354" height="64" rx="12" fill="#1d1730"/>
+  <circle cx="355" cy="208" r="13" fill="#45d19a"/>
+  <path d="M349 208l5 5 9-10" fill="none" stroke="#10251c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="380" y="204" fill="#f4efff" font-family="Arial, sans-serif" font-size="14" font-weight="700">All tests passed</text>
+  <text x="380" y="224" fill="#aaa0c2" font-family="Arial, sans-serif" font-size="12">4 tests - 12 seconds</text>
+  <rect x="330" y="260" width="354" height="56" rx="10" fill="#19142a"/>
+  <rect x="330" y="328" width="354" height="56" rx="10" fill="#19142a"/>
+  <rect x="330" y="396" width="354" height="34" rx="10" fill="#4a2876"/>
+  <text x="507" y="418" fill="#f4efff" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">Run tests</text>
+</svg>

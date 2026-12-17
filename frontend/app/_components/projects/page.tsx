@@ -54,6 +54,16 @@ const projects: Project[] = [
     imageAlt: "Company Screen Finder website preview",
     accent: "violet",
   },
+  {
+    title: "Playwright Automation Framework",
+    number: "04",
+    tech: ["Playwright", "TypeScript", "Node.js"],
+    desc: "An automation framework for end-to-end testing of web applications.",
+    codeLink: "https://github.com/DevJomar2793/PlayWright",
+    image: "/project-playwright.svg",
+    imageAlt: "Playwright automation framework preview",
+    accent: "violet",
+  },
 ];
 
 const games = [
